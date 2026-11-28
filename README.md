@@ -31,23 +31,24 @@ My strongest professional experience is in WordPress and WooCommerce. I am also 
 
 **WordPress plugin · Active development**
 
-A modular diagnostic tool for inspecting WordPress environments and selected integration signals.
+A modular, read-only diagnostic plugin for inspecting WordPress environments, plugins, themes, server configuration, filesystem capacity, HTTP/SSL behavior, and selected WooCommerce and multilingual integration signals.
 
 - Separates diagnostic checks from the administration interface.
-- Reports structured results with severity and supporting information.
-- Includes CLI regression tests and a PHP-version CI matrix.
-- Intended as a diagnostic aid, not a comprehensive security audit or monitoring service.
+- Uses structured results with severity and supporting evidence.
+- Includes lightweight PHP CLI regression tests and a PHP 7.4–8.4 CI matrix.
+- Includes a read-only Debug Center for inspecting debug configuration and safe log-target metadata; it does not expose log contents.
+- Intended as a diagnostic aid, not a comprehensive audit or monitoring solution.
 
 ### [WooCommerce Catalog Toolkit](https://github.com/marco-developer-24/woocommerce-catalog-toolkit)
 
-**Python desktop-oriented application · Active development**
+**Python local application · Active development**
 
 A local application for preparing new WooCommerce product listings from supplier CSV files.
 
 - Inspects supplier data and maps source columns.
 - Compares supplier SKUs against a WooCommerce product export.
-- Supports explicit, manual product selection and category-destination review.
-- Produces a CSV for human review and a separate WooCommerce import.
+- Supports explicit, manual product selection and category-destination confirmation.
+- Produces a reviewable CSV for a separate WooCommerce import.
 - Does not connect directly to a store, write to its database, or import products.
 
 The current interface uses NiceGUI. The project does not use the earlier Streamlit prototype.
@@ -63,17 +64,17 @@ Resolves language-switch destinations through manual mappings and, when availabl
 - Preserves the original language-selector link when a destination cannot be resolved.
 - Documents its selector and URL-detection assumptions.
 
-### [Woo Dynamic Product Filters](https://github.com/marco-developer-24/woo-dynamic-product-filters)
+### [Dynamic Filters](https://github.com/marco-developer-24/woo-dynamic-product-filters)
 
 **WooCommerce plugin · Active development**
 
-A category-aware product filtering plugin for WooCommerce catalogs. The current frontend applies filters through a page reload; AJAX filtering is not active.
+A WooCommerce product-filtering plugin based on the store's configured filter mappings. The current frontend applies filters through a page reload; AJAX filtering is not active.
 
 ### [WordPress Plugin CI Blueprint](https://github.com/marco-developer-24/wp-plugin-ci-blueprint)
 
 **Reusable developer tooling**
 
-A starting point for PHP quality checks, PHPUnit smoke tests, compatibility checks, and release ZIP packaging with GitHub Actions.
+A starting point for PHP code-style and compatibility checks, PHPUnit smoke testing, and release ZIP packaging with GitHub Actions.
 
 It is a CI baseline, not a complete WordPress or WooCommerce integration-testing environment.
 
